@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("https://assets.nflxext.com/ffe/siteui/vlv3/9f5bce2a-background.jpg") no-repeat center center/cover;
+}
+
+.login-container {
+    width: 350px;
+    margin: 100px auto;
+    background: rgba(0,0,0,0.75);
+    padding: 40px;
+    border-radius: 5px;
+    color: white;
+}
+
+h1 {
+    color: red;
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: #333;
+    border: none;
+    color: white;
+    border-radius: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: red;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkred;
+}
+
+#error-msg {
+    color: red;
+    text-align: center;
+}

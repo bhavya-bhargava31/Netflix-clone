@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Netflix Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="login-container">
+    <h1>NETFLIX</h1>
+
+    <form id="loginForm">
+        <input type="email" id="email" placeholder="Email or phone number" required>
+        <input type="password" id="password" placeholder="Password" required>
+
+        <button type="submit">Sign In</button>
+    </form>
+
+    <p id="error-msg"></p>
+</div>
+<form id="loginForm">
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button type="submit">Sign In</button>
+</form>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", async function(e){
+    e.preventDefault();
+
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+
+    const res = await fetch("http://localhost:5000/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email, password })
+    });
+
+    const data = await res.json();
+
+    if(data.token){
+        localStorage.setItem("token", data.token);
+        window.location.href = "index.html";
+    } else {
+        alert(data.message);
+    }
+});
+</script>
+
+</body>
+</html>

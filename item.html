@@ -22,15 +22,43 @@
           class="logo"
         />
       </div>
-      <div class="navbar-nav">
-        <a href="#" class="nav-link">Home</a>
-        <a href="#" class="nav-link">Tv Shows</a>
-        <a href="#" class="nav-link">Movies</a>
+      <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search movies..." onkeyup="searchMovie()">
+    <button onclick="searchMovie()">
+        <i class="fa fa-search"></i>
+    </button>
+</div>
+      <div class="navbar-nav"><ul class="nav-links">
+    <li><a href="#" class="nav-link">Home</a></li>
+    <li class="dropdown">
+        <a href="#">TV Shows ▼</a>
+        <ul class="dropdown-menu">
+            <li><a href="#">Action</a></li>
+            <li><a href="#">Comedy</a></li>
+            <li><a href="#">Drama</a></li>
+            <li><a href="#">Horror</a></li>
+            <li><a href="#">Sci-Fi</a></li>
+        </ul>
+    </li>
+
+    <li class="dropdown">
+        <a href="#">Movies ▼</a>
+        <ul class="dropdown-menu">
+            <li><a href="#">Action</a></li>
+            <li><a href="#">Romance</a></li>
+            <li><a href="#">Thriller</a></li>
+            <li><a href="#">Adventure</a></li>
+            <li><a href="#">Documentary</a></li>
+        </ul>
+    </li>
+
+    <li><a href="#">New & Popular</a></li>
+    <li><a href="#">My List</a></li>
+</ul>
         <a href="#" class="nav-link">New & Popular</a>
         <a href="#" class="nav-link">My Lists</a>
       </div>
       <div class="navbar-right">
-        <i class="fas fa-search"></i>
         <i class="fas fa-bell"></i>
         <img
           src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png"
@@ -66,7 +94,7 @@
         <div class="content-row">
           <!-- Cards -->
           <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
+            <img src="images/mission.jpeg" alt="When Life Gives You Tangerines" />
             <div class="netflix-badge">N</div>
 
             <div class="card-overlay">
@@ -91,8 +119,8 @@
           </div>
 
           <!-- Cards -->
-          <div class="content-card">
-            <img src="th.jpeg" alt="Humpty Sharma ki Dulhania" />
+          <div class="content-card" data-title="Humpty Sharma ki Dulhania" data-link="stranger.html">
+            <img src="images/th.jpeg" alt="Humpty Sharma ki Dulhania" />
             <div class="netflix-badge">N</div>
 
             <div class="card-overlay">
@@ -118,7 +146,7 @@
 
           <!-- Cards -->
           <div class="content-card">
-            <img src="chaava.jpeg" alt="Chaava" />
+            <img src="images/chaava.jpeg" alt="Chaava" />
             <div class="netflix-badge">N</div>
 
             <div class="card-overlay">
@@ -144,7 +172,7 @@
 
           <!-- Cards -->
           <div class="content-card">
-            <img src="OIP (1).jpeg" alt="Total Dhamaal" />
+            <img src="images/OIP (1).jpeg" alt="Total Dhamaal" />
             <div class="netflix-badge">N</div>
 
             <div class="card-overlay">
@@ -169,8 +197,8 @@
           </div>
 
           <!-- Cards -->
-          <div class="content-card">
-            <img src="OIP (2).jpeg" alt="RRR" />
+          <div class="content-card" data-title="rrr" data-link="https://youtu.be/8uLxyfznjhE?si=6GzVCIUvnTOtYA6I">
+            <img src="images/OIP (2).jpeg" alt="RRR" />
             <div class="netflix-badge">N</div>
 
             <div class="card-overlay">
@@ -205,7 +233,7 @@
         <div class="content-row">
           <!-- Cards -->
           <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
+            <img src="images/pathaan.jpg" alt="When Life Gives You Tangerines" />
             <div class="netflix-badge">N</div>
 
             <div class="card-overlay">
@@ -213,7 +241,7 @@
                 <div class="netflix-badge">N</div>
               </div>
               <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
+                <div class="overlay-title">Pathaan</div>
                 <div class="overlay-controls">
                   <div class="control-btn play-btn"></div>
                   <div class="control-btn check-btn"></div>
@@ -231,7 +259,7 @@
 
           <!-- Cards -->
           <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
+            <img src="images/rrr.jpg" alt="When Life Gives You Tangerines" />
             <div class="netflix-badge">N</div>
 
             <div class="card-overlay">
@@ -239,7 +267,7 @@
                 <div class="netflix-badge">N</div>
               </div>
               <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
+                <div class="overlay-title">RRR</div>
                 <div class="overlay-controls">
                   <div class="control-btn play-btn"></div>
                   <div class="control-btn check-btn"></div>
@@ -257,7 +285,7 @@
 
           <!-- Cards -->
           <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
+            <img src="images/dangal.jpg" alt="Dangal" />
             <div class="netflix-badge">N</div>
 
             <div class="card-overlay">
@@ -265,7 +293,7 @@
                 <div class="netflix-badge">N</div>
               </div>
               <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
+                <div class="overlay-title">Dangal</div>
                 <div class="overlay-controls">
                   <div class="control-btn play-btn"></div>
                   <div class="control-btn check-btn"></div>
@@ -283,7 +311,7 @@
 
           <!-- Cards -->
           <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
+            <img src="images/ek tha tiger.jpg" alt="When Life Gives You Tangerines" />
             <div class="netflix-badge">N</div>
 
             <div class="card-overlay">
@@ -291,7 +319,7 @@
                 <div class="netflix-badge">N</div>
               </div>
               <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
+                <div class="overlay-title">Ek Tha Tiger</div>
                 <div class="overlay-controls">
                   <div class="control-btn play-btn"></div>
                   <div class="control-btn check-btn"></div>
@@ -309,7 +337,7 @@
 
           <!-- Cards -->
           <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
+            <img src="images/jai ho.jpg" alt="When Life Gives You Tangerines" />
             <div class="netflix-badge">N</div>
 
             <div class="card-overlay">
@@ -317,7 +345,7 @@
                 <div class="netflix-badge">N</div>
               </div>
               <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
+                <div class="overlay-title">Jai Ho</div>
                 <div class="overlay-controls">
                   <div class="control-btn play-btn"></div>
                   <div class="control-btn check-btn"></div>
@@ -336,283 +364,7 @@
       </section>
     </div>
 
-    <!-- Movie row -->
-    <div class="container">
-      <section class="content-section">
-        <h2 class="section-title">Only On Netflix</h2>
-
-        <div class="content-row">
-          <!-- Cards -->
-          <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
-            <div class="netflix-badge">N</div>
-
-            <div class="card-overlay">
-              <div class="overlay-top">
-                <div class="netflix-badge">N</div>
-              </div>
-              <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
-                <div class="overlay-controls">
-                  <div class="control-btn play-btn"></div>
-                  <div class="control-btn check-btn"></div>
-                  <div class="control-btn thumbs-btn"></div>
-                  <div class="control-btn more-btn"></div>
-                </div>
-                <div class="overlay-info">
-                  <div class="info-badge">TV-MA</div>
-                  <div class="info-badge">Limited Series</div>
-                  <div class="info-badge">HD</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Cards -->
-          <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
-            <div class="netflix-badge">N</div>
-
-            <div class="card-overlay">
-              <div class="overlay-top">
-                <div class="netflix-badge">N</div>
-              </div>
-              <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
-                <div class="overlay-controls">
-                  <div class="control-btn play-btn"></div>
-                  <div class="control-btn check-btn"></div>
-                  <div class="control-btn thumbs-btn"></div>
-                  <div class="control-btn more-btn"></div>
-                </div>
-                <div class="overlay-info">
-                  <div class="info-badge">TV-MA</div>
-                  <div class="info-badge">Limited Series</div>
-                  <div class="info-badge">HD</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Cards -->
-          <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
-            <div class="netflix-badge">N</div>
-
-            <div class="card-overlay">
-              <div class="overlay-top">
-                <div class="netflix-badge">N</div>
-              </div>
-              <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
-                <div class="overlay-controls">
-                  <div class="control-btn play-btn"></div>
-                  <div class="control-btn check-btn"></div>
-                  <div class="control-btn thumbs-btn"></div>
-                  <div class="control-btn more-btn"></div>
-                </div>
-                <div class="overlay-info">
-                  <div class="info-badge">TV-MA</div>
-                  <div class="info-badge">Limited Series</div>
-                  <div class="info-badge">HD</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Cards -->
-          <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
-            <div class="netflix-badge">N</div>
-
-            <div class="card-overlay">
-              <div class="overlay-top">
-                <div class="netflix-badge">N</div>
-              </div>
-              <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
-                <div class="overlay-controls">
-                  <div class="control-btn play-btn"></div>
-                  <div class="control-btn check-btn"></div>
-                  <div class="control-btn thumbs-btn"></div>
-                  <div class="control-btn more-btn"></div>
-                </div>
-                <div class="overlay-info">
-                  <div class="info-badge">TV-MA</div>
-                  <div class="info-badge">Limited Series</div>
-                  <div class="info-badge">HD</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Cards -->
-          <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
-            <div class="netflix-badge">N</div>
-
-            <div class="card-overlay">
-              <div class="overlay-top">
-                <div class="netflix-badge">N</div>
-              </div>
-              <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
-                <div class="overlay-controls">
-                  <div class="control-btn play-btn"></div>
-                  <div class="control-btn check-btn"></div>
-                  <div class="control-btn thumbs-btn"></div>
-                  <div class="control-btn more-btn"></div>
-                </div>
-                <div class="overlay-info">
-                  <div class="info-badge">TV-MA</div>
-                  <div class="info-badge">Limited Series</div>
-                  <div class="info-badge">HD</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </div>
-
-    <!-- Movie row -->
-    <div class="container">
-      <section class="content-section">
-        <h2 class="section-title">Only On Netflix</h2>
-
-        <div class="content-row">
-          <!-- Cards -->
-          <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
-            <div class="netflix-badge">N</div>
-
-            <div class="card-overlay">
-              <div class="overlay-top">
-                <div class="netflix-badge">N</div>
-              </div>
-              <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
-                <div class="overlay-controls">
-                  <div class="control-btn play-btn"></div>
-                  <div class="control-btn check-btn"></div>
-                  <div class="control-btn thumbs-btn"></div>
-                  <div class="control-btn more-btn"></div>
-                </div>
-                <div class="overlay-info">
-                  <div class="info-badge">TV-MA</div>
-                  <div class="info-badge">Limited Series</div>
-                  <div class="info-badge">HD</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Cards -->
-          <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
-            <div class="netflix-badge">N</div>
-
-            <div class="card-overlay">
-              <div class="overlay-top">
-                <div class="netflix-badge">N</div>
-              </div>
-              <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
-                <div class="overlay-controls">
-                  <div class="control-btn play-btn"></div>
-                  <div class="control-btn check-btn"></div>
-                  <div class="control-btn thumbs-btn"></div>
-                  <div class="control-btn more-btn"></div>
-                </div>
-                <div class="overlay-info">
-                  <div class="info-badge">TV-MA</div>
-                  <div class="info-badge">Limited Series</div>
-                  <div class="info-badge">HD</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Cards -->
-          <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
-            <div class="netflix-badge">N</div>
-
-            <div class="card-overlay">
-              <div class="overlay-top">
-                <div class="netflix-badge">N</div>
-              </div>
-              <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
-                <div class="overlay-controls">
-                  <div class="control-btn play-btn"></div>
-                  <div class="control-btn check-btn"></div>
-                  <div class="control-btn thumbs-btn"></div>
-                  <div class="control-btn more-btn"></div>
-                </div>
-                <div class="overlay-info">
-                  <div class="info-badge">TV-MA</div>
-                  <div class="info-badge">Limited Series</div>
-                  <div class="info-badge">HD</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Cards -->
-          <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
-            <div class="netflix-badge">N</div>
-
-            <div class="card-overlay">
-              <div class="overlay-top">
-                <div class="netflix-badge">N</div>
-              </div>
-              <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
-                <div class="overlay-controls">
-                  <div class="control-btn play-btn"></div>
-                  <div class="control-btn check-btn"></div>
-                  <div class="control-btn thumbs-btn"></div>
-                  <div class="control-btn more-btn"></div>
-                </div>
-                <div class="overlay-info">
-                  <div class="info-badge">TV-MA</div>
-                  <div class="info-badge">Limited Series</div>
-                  <div class="info-badge">HD</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Cards -->
-          <div class="content-card">
-            <img src="mission.jpeg" alt="When Life Gives You Tangerines" />
-            <div class="netflix-badge">N</div>
-
-            <div class="card-overlay">
-              <div class="overlay-top">
-                <div class="netflix-badge">N</div>
-              </div>
-              <div class="overlay-bottom">
-                <div class="overlay-title">When Life Gives You Tangerines</div>
-                <div class="overlay-controls">
-                  <div class="control-btn play-btn"></div>
-                  <div class="control-btn check-btn"></div>
-                  <div class="control-btn thumbs-btn"></div>
-                  <div class="control-btn more-btn"></div>
-                </div>
-                <div class="overlay-info">
-                  <div class="info-badge">TV-MA</div>
-                  <div class="info-badge">Limited Series</div>
-                  <div class="info-badge">HD</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </div>
+    
 
     <!-- Footer Section -->
     <footer class="footer">

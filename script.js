@@ -25,3 +25,33 @@ movieCard.forEach((card) => {
     card.style.transform = "scale(1)";
   });
 });
+function searchMovie(){
+
+let input = document.getElementById("searchInput").value.toLowerCase();
+
+let movies = document.querySelectorAll(".content-card");
+
+movies.forEach(function(movie){
+
+let title = movie.getAttribute("data-title");
+
+if(title.includes(input)){
+movie.style.display = "block";
+}else{
+movie.style.display = "none";
+}
+
+});
+
+}
+document.querySelectorAll(".content-card").forEach(function(card){
+
+card.addEventListener("click", function(){
+
+let link = card.getAttribute("data-link");
+
+window.open(link, "_blank");
+
+});
+
+});
